@@ -1,0 +1,20 @@
+# Secrets & local runtime configs
+env
+*.env
+!*.env.example
+*.tmp
+immich_db_password.tmp
+
+# Runtime data, logs, state, PIDs
+*.log
+*.pid
+*.db
+*.sqlite
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Compiled binaries
+*.so
+*.o
+*.node
